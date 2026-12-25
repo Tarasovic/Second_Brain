@@ -1,4 +1,4 @@
-# A second brain that Claude reads first
+# Second Brain - Claude/Obsidian Setup
 
 A personal knowledge base built with [Obsidian](https://obsidian.md) and [Claude](https://claude.com/claude-code). I save what I learn in my own words. When I ask Claude for help, it searches my notes first, by tag, and only then uses anything else.
 
